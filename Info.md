@@ -16,7 +16,7 @@ let isActive: boolean = true;
 
 ```ts
 let numbers: number[] = [1, 2, 3];
-let user: [string, number] = ["Alice", 25]; // Tuple
+let user: [string, number] = ["Alice", 25]; //Tuple
 ```
 
 ---
